@@ -1,0 +1,3 @@
+Name: Ahmed Abd El-Latif
+Committee / Track: Head of Back-End (MSP Tech Club - ASU)
+One Thing I Learned Today: Always use git revert instead of git reset on shared team branches!

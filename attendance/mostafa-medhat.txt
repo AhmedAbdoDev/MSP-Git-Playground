@@ -1,0 +1,3 @@
+Name: Mostafa Medhat
+Committee / Track: Technical Speaker (MSP Tech Club - ASU)
+One Thing I Learned Today: The Staging Area lets you adjust the frame before taking a commit snapshot.
