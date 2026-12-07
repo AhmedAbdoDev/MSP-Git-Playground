@@ -31,7 +31,7 @@ Follow these exact 5 steps from the **Hands-On 4** slide:
 Click **Fork** at the top right if you do not have direct push access, then clone the shared workshop repository and enter it:
 
 ```bash
-git clone https://github.com/AhmedAbdoDev/MSP-Git-Playground.git
+git clone https://github.com/<your-username>/MSP-Git-Playground.git
 cd MSP-Git-Playground
 ```
 
